@@ -44,4 +44,4 @@ I'm Pothana Vandhitha Peram, an enthusiastic B.Tech student interested in Electr
 ---
 ⭐ Thank you for visiting my portfolio!
 ## Project Output
-![Smart Food Storage Safety System Output](output.jpg)
+![Smart Food Storage Safety System Output](output.jpeg)
