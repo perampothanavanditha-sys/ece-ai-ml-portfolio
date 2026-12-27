@@ -41,7 +41,7 @@ I'm Pothana Vandhitha Peram, an enthusiastic B.Tech student interested in Electr
 🤝 Connect With Me
 
 - GitHub: "My GitHub Profile" (https://github.com/perampothanavanditha-sys)
-
 ---
-
 ⭐ Thank you for visiting my portfolio!
+## Project Output
+![Smart Food Storage Safety System Output](output.jpg)
